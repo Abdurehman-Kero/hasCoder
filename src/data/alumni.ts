@@ -1,5 +1,5 @@
 /**
- * Graduates, in the style of AddisCoder's alumni list (Year · Student · Hometown · Info).
+ * Graduates list (Year · Student · Hometown · Info).
  * Add real graduates (with their permission) and the Alumni page renders them automatically.
  * Photos go in /public/images/alumni/.
  */

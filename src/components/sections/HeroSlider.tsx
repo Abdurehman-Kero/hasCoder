@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { cn } from '@/lib/cn'
+import WaveDivider from '@/components/ui/WaveDivider'
 
 interface Slide {
   id: number
@@ -19,7 +20,7 @@ const slides: Slide[] = [
   {
     id: 1,
     hashtag: '#StudentsTeachingStudents',
-    description: 'A free Python & algorithms bootcamp, built by AddisCoder graduates for high school students in Addis Ababa.',
+    description: 'A free Python & algorithms bootcamp, started by high schoolers, for high schoolers in Addis Ababa.',
     btnText: 'Our Story',
     btnLink: '/about',
     image: '/images/class-hands-on.webp',
@@ -76,7 +77,7 @@ export default function HeroSlider() {
 
   return (
     <section
-      className="relative flex min-h-[90vh] items-center justify-center overflow-hidden bg-neutral-950 select-none md:min-h-screen"
+      className="relative flex min-h-[90vh] items-center justify-center overflow-hidden bg-navy-dark select-none md:min-h-screen"
       aria-roledescription="carousel"
       aria-label="Highlights"
     >
@@ -102,8 +103,10 @@ export default function HeroSlider() {
               className="h-full min-h-full w-full object-cover"
               style={{ objectPosition: s.position }}
             />
-            <div className="absolute inset-0 bg-black/55" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-black/30" />
+            {/* soft navy wash instead of black, with a hint of ember at the corner */}
+            <div className="absolute inset-0 bg-navy-dark/60" />
+            <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/50 via-transparent to-navy/20" />
+            <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-primary/20" />
           </div>
 
           <div className="relative z-10 flex w-full max-w-4xl flex-col items-center justify-start px-5 pt-24 pb-8 text-center sm:justify-center sm:px-10 sm:py-32">
@@ -111,7 +114,7 @@ export default function HeroSlider() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2, ease: [0.215, 0.61, 0.355, 1] }}
-              className="mb-3 font-heading text-3xl font-extrabold tracking-tight text-white drop-shadow-md sm:mb-6 sm:text-6xl md:text-7xl"
+              className="mb-3 font-heading text-[1.3rem] font-bold tracking-tight text-white drop-shadow-md min-[420px]:text-3xl sm:mb-6 sm:text-5xl md:text-6xl lg:text-7xl"
             >
               {s.hashtag}
             </motion.h1>
@@ -119,7 +122,7 @@ export default function HeroSlider() {
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.38, ease: [0.215, 0.61, 0.355, 1] }}
-              className="text-balance mx-auto max-w-3xl text-sm leading-relaxed font-normal text-white/95 drop-shadow sm:text-xl md:text-2xl"
+              className="text-balance mx-auto max-w-3xl text-sm leading-relaxed font-normal text-white/95 sm:text-xl md:text-2xl"
             >
               {s.description}
             </motion.p>
@@ -131,7 +134,7 @@ export default function HeroSlider() {
             >
               <Link
                 to={s.btnLink}
-                className="inline-block rounded bg-secondary px-3.5 py-2 text-[9px] font-bold tracking-[0.2em] text-neutral-950 uppercase shadow-sm transition-all duration-300 hover:scale-[1.02] hover:bg-secondary-light hover:shadow-secondary/20 sm:px-5 sm:py-2.5 sm:text-[11px]"
+                className="gradient-cta inline-block rounded-full px-6 py-2.5 text-xs font-medium text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:brightness-105 sm:px-8 sm:py-3 sm:text-sm"
               >
                 {s.btnText}
               </Link>
@@ -159,7 +162,7 @@ export default function HeroSlider() {
         </svg>
       </button>
 
-      <div className="absolute bottom-6 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2" role="tablist" aria-label="Choose slide">
+      <div className="absolute bottom-20 left-1/2 z-20 flex sm:bottom-28 md:bottom-32 -translate-x-1/2 items-center gap-2" role="tablist" aria-label="Choose slide">
         {slides.map((sl, i) => (
           <button
             key={sl.id}
@@ -171,6 +174,7 @@ export default function HeroSlider() {
           />
         ))}
       </div>
+      <WaveDivider className="z-10" />
     </section>
   )
 }

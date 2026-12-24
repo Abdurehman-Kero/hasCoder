@@ -4,7 +4,7 @@ import SectionHeading from '@/components/ui/SectionHeading'
 import ScrollReveal from '@/components/ui/ScrollReveal'
 import Button from '@/components/ui/Button'
 import CTABanner from '@/components/ui/CTABanner'
-import Roots from '@/components/sections/Roots'
+import StudentsFirst from '@/components/sections/StudentsFirst'
 import { alumni as staticAlumni } from '@/data/alumni'
 import { BUCKET_PHOTOS, fetchAlumni, fetchBatches, publicUrl } from '@/lib/api'
 import { hasBackend } from '@/lib/supabase'
@@ -45,7 +45,7 @@ function Avatar({ a }: { a: Person }) {
   return a.photo ? (
     <img src={a.photo} alt={a.name} loading="lazy" className="h-14 w-14 rounded-full object-cover" />
   ) : (
-    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 font-heading font-bold text-primary">{initials(a.name)}</span>
+    <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 font-heading font-semibold text-primary">{initials(a.name)}</span>
   )
 }
 
@@ -95,7 +95,7 @@ function AlumniDirectory() {
                 <div className="gradient-gold mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl text-neutral-900">
                   <Repeat2 className="h-8 w-8" />
                 </div>
-                <h3 className="mb-3 font-heading text-2xl font-bold text-neutral-900 dark:text-white">Alumni stories are on the way</h3>
+                <h3 className="mb-3 font-heading text-2xl font-semibold text-navy dark:text-white">Alumni stories are on the way</h3>
                 <p className="mb-6 leading-relaxed text-neutral-600 dark:text-neutral-400">
                   We are collecting stories from our first cohort — where they are from, what they built and what they plan to do next. Are
                   you a Cohort 1 graduate? We would love to feature you.
@@ -116,7 +116,7 @@ function AlumniDirectory() {
             {groups.map((g) => (
               <div key={g.key}>
                 <SectionHeading title={g.title} subtitle={g.subtitle} />
-                {/* AddisCoder-style table on desktop: Year · Student · Hometown · Info */}
+                {/* table on desktop: Year · Student · Hometown · Info */}
                 <div className="hidden overflow-hidden rounded-2xl border border-neutral-100 bg-white shadow-sm md:block dark:border-neutral-800 dark:bg-dark-card">
                   <table className="w-full text-left text-sm">
                     <thead className="bg-primary text-white">
@@ -150,7 +150,7 @@ function AlumniDirectory() {
                 {/* cards on mobile */}
                 <div className="space-y-4 md:hidden">
                   {g.people.map((a) => (
-                    <div key={a.key} className="rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
+                    <div key={a.key} className="rounded-2xl border border-navy/5 bg-soft p-5 dark:border-neutral-800 dark:bg-dark-card">
                       <div className="mb-3 flex items-center gap-3">
                         <Avatar a={a} />
                         <div className="min-w-0">
@@ -192,16 +192,16 @@ export default function Alumni() {
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading
             title="From Students to Teachers"
-            subtitle="HAS Coders itself was started by AddisCoder graduates — and we want the same cycle to continue with every cohort."
+            subtitle="HAS Coders itself was started by high school students — and we want the same cycle to continue with every cohort."
           />
           <div className="grid gap-8 pt-2 md:grid-cols-3">
             {cycle.map((c, i) => (
               <ScrollReveal key={c.title} delay={i * 0.15}>
                 <div className="relative h-full rounded-2xl border border-neutral-100 bg-white p-8 text-center shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <div className="gradient-primary mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl text-white">
+                  <div className="icon-tile mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl">
                     <c.icon className="h-7 w-7" />
                   </div>
-                  <h3 className="mb-2 font-heading text-xl font-bold text-neutral-900 dark:text-white">{c.title}</h3>
+                  <h3 className="mb-2 font-heading text-xl font-semibold text-navy dark:text-white">{c.title}</h3>
                   <p className="leading-relaxed text-neutral-600 dark:text-neutral-400">{c.text}</p>
                   {i < cycle.length - 1 && <ArrowRight className="absolute top-1/2 -right-6 hidden h-8 w-8 -translate-y-1/2 text-secondary md:block" />}
                 </div>
@@ -213,7 +213,7 @@ export default function Alumni() {
 
       <AlumniDirectory />
 
-      <Roots />
+      <StudentsFirst />
       <CTABanner
         title="Join the next generation of HAS Coders"
         subtitle="Apply for Summer 2027 — and one day, come back to teach."

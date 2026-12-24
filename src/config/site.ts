@@ -55,8 +55,6 @@ export const site = {
     },
   ],
 
-  /** AddisCoder is the program our founders graduated from. */
-  addiscoderUrl: 'https://www.addiscoder.com/',
 } as const
 
 export const programFacts = {

@@ -1,9 +1,9 @@
 # HAS Coders — website
 
-The official site for **HAS Coders**, the free, student-led Python & algorithms bootcamp for Ethiopian high school students, built by AddisCoder graduates.
+The official site for **HAS Coders**, the free, student-led Python & algorithms bootcamp for Ethiopian high school students, built by high schoolers, for high schoolers.
 
-- **Look & feel:** follows the ETKNOCS design system — Ethiopian green `#0b6e4f`, gold `#f4b400`, red `#c62828`, Outfit headings + Inter body, frosted navbar, hashtag hero slider, gold dash-dot-dash section headings, dark mode.
-- **Content structure:** covers everything AddisCoder's site has — About, Alumni, Apply (students + teaching assistants), Donate/Support, Staff, History, Photos and a per-year Syllabus — rewritten for HAS Coders.
+- **Look & feel:** photo hero slider, orange gradient buttons and stats band (`#ee4700` → `#f89c30`), navy headings and footer (`#304060`), warm cream cards (`#fcf4e8`), white navbar, Poppins type, dark mode.
+- **Content structure:** About, Alumni, Apply (students + teaching assistants), Donate/Support, Team, History, Photos and a per-year Syllabus.
 - **Stack:** Vite · React 19 · TypeScript · Tailwind CSS v4 · React Router · Framer Motion · lucide-react. Fonts are self-hosted (no Google Fonts request).
 
 ## Run it
@@ -110,7 +110,7 @@ Visitors only ever see rows marked **Public**; only people you add as admins can
 | --- | --- |
 | **Batches** | Create a batch (e.g. “Cohort 2 · 2027”). “Cohort 1” is created for you. A hidden batch hides all of its materials and alumni. |
 | **Course materials** | Pick a batch → *Add material*: title, type, day, then upload a file (≤ 50 MB) **or** paste a link (YouTube, Drive, GitHub). Toggle **Public/Hidden** any time. |
-| **Team** | Pick a batch → *Add team member*: name, role (Instructor / Teaching Assistant / Organizer / Guest Speaker), school or company, photo, optional profile link. The public Team page shows one tab per year, grouped by role, like AddisCoder’s “2026 Staff”. Many of our team are still students — the form asks you to confirm they agreed to be shown. |
+| **Team** | Pick a batch → *Add team member*: name, role (Instructor / Teaching Assistant / Organizer / Guest Speaker), school or company, photo, optional profile link. The public Team page shows one tab per year, grouped by role. Many of our team are still students — the form asks you to confirm they agreed to be shown. |
 | **Alumni** | Pick a batch → *Add student*: name, hometown, school, story, optional photo. Students are minors — get the student’s **and a parent/guardian’s** OK before making anyone public (the form asks you to confirm). |
 | **Donations** | **Ways to give**: add each verified bank account, mobile-money number or payment link (donors get a copy button). **Supporters**: add the people and organizations you want to thank publicly (only with their OK). Until a way to give is published, the Donate page tells people to contact you. |
 

@@ -41,15 +41,15 @@ export default function AnimatedCounter({ end, suffix = '', prefix = '', label, 
       transition={{ duration: 0.5 }}
       className="group text-center"
     >
-      <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10 text-3xl text-secondary transition-transform duration-300 group-hover:scale-110">
+      <div className="icon-tile mb-4 inline-flex h-12 w-12 items-center justify-center text-xl transition-transform duration-300 group-hover:scale-110">
         {icon}
       </div>
-      <div className="mb-2 font-heading text-4xl font-bold text-white md:text-5xl">
+      <div className="mb-2 font-heading text-4xl font-semibold text-navy md:text-5xl dark:text-white">
         {prefix}
         {plain ? value : value.toLocaleString()}
         {suffix}
       </div>
-      <div className="text-sm font-medium tracking-wider text-white/70 uppercase">{label}</div>
+      <div className="text-xs font-medium tracking-wider text-navy/60 uppercase dark:text-white/70">{label}</div>
     </motion.div>
   )
 }

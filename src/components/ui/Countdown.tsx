@@ -32,7 +32,7 @@ export default function Countdown({ to }: { to: string }) {
           key={label}
           className="w-[72px] rounded-xl border border-neutral-100 bg-white px-2 py-3 text-center shadow-sm sm:w-24 sm:py-4 dark:border-neutral-800 dark:bg-dark-card"
         >
-          <div className="font-heading text-3xl font-bold text-primary tabular-nums sm:text-4xl dark:text-primary-light">
+          <div className="font-heading text-3xl font-semibold text-primary tabular-nums sm:text-4xl dark:text-primary-light">
             {String(n).padStart(2, '0')}
           </div>
           <div className="mt-1 text-[10px] font-semibold tracking-wider text-neutral-500 uppercase sm:text-xs">{label}</div>

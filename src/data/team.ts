@@ -1,5 +1,5 @@
 /**
- * Staff, listed per cohort (like AddisCoder's "2026 Staff → Lecturers / Teaching Assistants").
+ * Staff, listed per cohort.
  * Add people here and the Team page fills itself in. Photos go in /public/images/team/.
  */
 export interface Member {
@@ -38,7 +38,7 @@ export const staff: StaffYear[] = [
 export const roles = [
   {
     title: 'Instructors',
-    text: 'AddisCoder graduates who plan the lessons and teach the daily sessions, turning what they learned into clear, beginner-friendly classes.',
+    text: 'High school students who plan the lessons and teach the daily sessions, turning what they learned into clear, beginner-friendly classes.',
   },
   {
     title: 'Teaching assistants',

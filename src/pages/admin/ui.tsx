@@ -50,7 +50,7 @@ export function SelectInput({
 export function Checkbox({ label, hint, checked, onChange }: { label: string; hint?: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
     <label className="flex cursor-pointer items-start gap-3">
-      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[#0b6e4f]" />
+      <input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} className="mt-0.5 h-5 w-5 shrink-0 accent-[#e8650a]" />
       <span>
         <span className="block text-sm font-semibold text-neutral-800 dark:text-neutral-200">{label}</span>
         {hint && <span className="block text-xs text-neutral-500">{hint}</span>}
@@ -111,7 +111,7 @@ export function PublishedBadge({ published, onToggle, busy }: { published: boole
       disabled={busy}
       title={published ? 'Visible to everyone — click to hide' : 'Hidden — click to publish'}
       className={cn(
-        'inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold transition disabled:opacity-60',
+        'inline-flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold transition disabled:opacity-60',
         published ? 'bg-primary/10 text-primary hover:bg-primary/20 dark:text-primary-light' : 'bg-neutral-200 text-neutral-600 hover:bg-neutral-300 dark:bg-neutral-800 dark:text-neutral-300',
       )}
     >
@@ -126,7 +126,7 @@ export function Card({ title, action, children }: { title?: string; action?: Rea
     <div className="rounded-2xl border border-neutral-200 bg-white p-4 shadow-sm sm:p-6 dark:border-neutral-800 dark:bg-dark-card">
       {(title || action) && (
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-          {title && <h2 className="font-heading text-lg font-bold text-neutral-900 dark:text-white">{title}</h2>}
+          {title && <h2 className="font-heading text-lg font-semibold text-navy dark:text-white">{title}</h2>}
           {action}
         </div>
       )}

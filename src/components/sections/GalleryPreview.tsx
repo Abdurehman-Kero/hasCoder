@@ -25,7 +25,7 @@ export default function GalleryPreview() {
                 <img src={p.src} alt={p.alt} loading="lazy" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 flex items-end bg-gradient-to-t from-black/60 via-black/20 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                   <div className="text-left">
-                    <span className="mb-1 inline-block rounded-full bg-secondary px-2.5 py-0.5 text-[10px] font-bold text-neutral-950">{p.tag}</span>
+                    <span className="mb-1 inline-block rounded-full bg-secondary px-2.5 py-0.5 text-[10px] font-semibold text-neutral-950">{p.tag}</span>
                     <p className="text-sm font-semibold text-white drop-shadow">{p.caption}</p>
                   </div>
                 </div>

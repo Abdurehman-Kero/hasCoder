@@ -70,7 +70,7 @@ create table if not exists public.alumni (
 );
 create index if not exists alumni_batch_idx on public.alumni (batch_id);
 
--- ---------- team / staff (per batch, like AddisCoder's "2026 Staff") ---
+-- ---------- team / staff (per batch) ---
 create table if not exists public.staff (
   id          uuid primary key default gen_random_uuid(),
   batch_id    uuid not null references public.batches (id) on delete cascade,

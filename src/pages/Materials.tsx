@@ -42,15 +42,15 @@ function MaterialRow({ m }: { m: Material }) {
         target="_blank"
         rel="noopener noreferrer"
         {...(isFile ? { download: m.file_name ?? true } : {})}
-        className="group flex items-start gap-4 rounded-2xl border border-neutral-100 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg sm:p-5 dark:border-neutral-800 dark:bg-dark-card"
+        className="group flex items-start gap-4 rounded-2xl border border-navy/5 bg-soft p-4 transition hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg sm:p-5 dark:border-neutral-800 dark:bg-dark-card"
       >
-        <span className="gradient-primary flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white">
+        <span className="icon-tile flex h-11 w-11 shrink-0 items-center justify-center rounded-xl">
           <Icon className="h-5 w-5" />
         </span>
         <span className="min-w-0 flex-1">
           <span className="block font-semibold text-neutral-900 dark:text-white">{m.title}</span>
           {m.description && <span className="mt-0.5 block text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{m.description}</span>}
-          <span className="mt-2 inline-block rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-bold tracking-wide text-primary uppercase dark:text-primary-light">
+          <span className="mt-2 inline-block rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold tracking-wide text-primary uppercase dark:text-primary-light">
             {kindLabels[m.kind]}
           </span>
         </span>
@@ -68,7 +68,7 @@ function Empty({ title, text }: { title: string; text: string }) {
       <div className="gradient-gold mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl text-neutral-900">
         <FolderOpen className="h-8 w-8" />
       </div>
-      <h3 className="mb-3 font-heading text-2xl font-bold text-neutral-900 dark:text-white">{title}</h3>
+      <h3 className="mb-3 font-heading text-2xl font-semibold text-navy dark:text-white">{title}</h3>
       <p className="mb-6 leading-relaxed text-neutral-600 dark:text-neutral-400">{text}</p>
       <div className="flex flex-wrap justify-center gap-3">
         <Button variant="primary" to="/syllabus">
@@ -131,7 +131,7 @@ export default function Materials() {
             <Empty title="Materials are coming soon" text="The first batch’s slides, notes and problem sets are being uploaded. They will appear here and stay free for everyone." />
           ) : (
             <>
-              {/* batch switcher (AddisCoder: one materials page per year) */}
+              {/* batch switcher (one materials page per year) */}
               <div className="mb-8 flex flex-wrap items-center justify-center gap-3" role="tablist" aria-label="Choose a batch">
                 {list.map((b) => (
                   <button
@@ -156,7 +156,7 @@ export default function Materials() {
 
               <ScrollReveal key={batch.id}>
                 <div className="mb-8 rounded-3xl border border-neutral-100 bg-neutral-50 p-6 sm:p-8 dark:border-neutral-800 dark:bg-dark-card">
-                  <h2 className="mb-2 font-heading text-2xl font-bold text-neutral-900 sm:text-3xl dark:text-white">
+                  <h2 className="mb-2 font-heading text-2xl font-semibold text-navy sm:text-3xl dark:text-white">
                     {batch.name} <span className="text-primary dark:text-primary-light">· {batch.year}</span>
                   </h2>
                   {batch.summary && <p className="mb-4 leading-relaxed text-neutral-600 dark:text-neutral-400">{batch.summary}</p>}
@@ -203,7 +203,7 @@ export default function Materials() {
                 <div className="space-y-10">
                   {groups.map(([day, items]) => (
                     <section key={day ?? 'general'} aria-labelledby={`d-${day ?? 'g'}`}>
-                      <h3 id={`d-${day ?? 'g'}`} className="mb-4 flex items-center gap-3 font-heading text-xl font-bold text-neutral-900 dark:text-white">
+                      <h3 id={`d-${day ?? 'g'}`} className="mb-4 flex items-center gap-3 font-heading text-xl font-semibold text-navy dark:text-white">
                         <span className="gradient-gold rounded-lg px-2.5 py-1 text-sm text-neutral-900">{day === null ? 'General' : `Day ${day}`}</span>
                         <span className="h-px flex-1 bg-neutral-200 dark:bg-neutral-800" />
                       </h3>

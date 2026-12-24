@@ -20,7 +20,7 @@ const ways = [
   {
     icon: Presentation,
     title: 'Teach & Mentor',
-    text: 'AddisCoder alumni, university students and strong programmers: help us run the next cohort as an instructor or teaching assistant.',
+    text: 'High schoolers, university students and strong programmers: help us run the next cohort as an instructor or teaching assistant.',
     points: ['Plan and teach sessions', 'Support students in the lab', 'Build your teaching skills'],
     cta: { label: 'Volunteer to teach', to: '/get-involved#volunteer' },
   },
@@ -77,11 +77,11 @@ export default function GetInvolved() {
           <div className="grid gap-8 pt-2 md:grid-cols-2">
             {ways.map((w, i) => (
               <ScrollReveal key={w.title} delay={(i % 2) * 0.12}>
-                <div className="flex h-full flex-col rounded-2xl border border-neutral-100 bg-white p-7 shadow-sm transition-shadow hover:shadow-xl dark:border-neutral-800 dark:bg-dark-card">
-                  <div className="gradient-primary mb-5 flex h-14 w-14 items-center justify-center rounded-xl text-white">
+                <div className="flex h-full flex-col rounded-2xl border border-navy/5 bg-soft p-7 transition-shadow hover:shadow-xl dark:border-neutral-800 dark:bg-dark-card">
+                  <div className="icon-tile mb-5 flex h-14 w-14 items-center justify-center rounded-xl">
                     <w.icon className="h-6 w-6" />
                   </div>
-                  <h3 className="mb-2 font-heading text-xl font-bold text-neutral-900 dark:text-white">{w.title}</h3>
+                  <h3 className="mb-2 font-heading text-xl font-semibold text-navy dark:text-white">{w.title}</h3>
                   <p className="mb-4 leading-relaxed text-neutral-600 dark:text-neutral-400">{w.text}</p>
                   <ul className="mb-6 space-y-1.5">
                     {w.points.map((p) => (
@@ -102,7 +102,7 @@ export default function GetInvolved() {
         </div>
       </section>
 
-      <section id="volunteer" className="ethiopian-pattern scroll-mt-24 bg-neutral-50 py-20 md:py-28 dark:bg-dark-surface">
+      <section id="volunteer" className="mesh-pattern scroll-mt-24 bg-neutral-50 py-20 md:py-28 dark:bg-dark-surface">
         <div className="mx-auto max-w-3xl px-4">
           <SectionHeading title="Volunteer Application" subtitle="Tell us a little about yourself and how you’d like to help the next cohort." />
           <ScrollReveal>
@@ -134,7 +134,6 @@ export default function GetInvolved() {
                   options={['Full program (2 weeks)', 'Some days', 'One session / guest talk', 'Remote support only']}
                 />
               </div>
-              <Select label="Did you attend AddisCoder?" name="addiscoder_alumnus" options={['Yes', 'No']} placeholder="Optional" />
               <Textarea label="Why would you like to help?" name="message" placeholder="Share a few lines about your experience and motivation…" />
               <div className="flex flex-wrap items-center gap-4">
                 <Button type="submit" variant="primary" size="lg" disabled={status === 'sending'}>

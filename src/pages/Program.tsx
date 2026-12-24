@@ -45,16 +45,16 @@ export default function Program() {
               <div key={a.id} id={a.id} className="grid scroll-mt-28 items-center gap-10 lg:grid-cols-2 lg:gap-16">
                 <ScrollReveal direction={flip ? 'left' : 'right'} className={cn(flip && 'lg:order-2')}>
                   <div className="mb-4 flex items-center gap-3">
-                    <div className="gradient-primary flex h-12 w-12 items-center justify-center rounded-xl text-white">
+                    <div className="icon-tile flex h-12 w-12 items-center justify-center rounded-xl">
                       <a.icon className="h-6 w-6" />
                     </div>
-                    <span className="text-xs font-bold tracking-wider text-primary uppercase dark:text-primary-light">Pillar {i + 1}</span>
+                    <span className="text-xs font-semibold tracking-wider text-primary uppercase dark:text-primary-light">Pillar {i + 1}</span>
                   </div>
-                  <h3 className="mb-3 font-heading text-2xl font-bold text-neutral-900 md:text-3xl dark:text-white">{a.title}</h3>
+                  <h3 className="mb-3 font-heading text-2xl font-semibold text-navy md:text-3xl dark:text-white">{a.title}</h3>
                   <p className="mb-6 leading-relaxed text-neutral-600 dark:text-neutral-400">{a.description}</p>
                   <div className="grid gap-6 rounded-2xl border border-neutral-100 bg-white p-5 sm:grid-cols-2 dark:border-neutral-800 dark:bg-dark-card">
                     <div>
-                      <h4 className="mb-2.5 text-xs font-bold tracking-wider text-neutral-900 uppercase dark:text-white">Objectives</h4>
+                      <h4 className="mb-2.5 text-xs font-semibold tracking-wider text-neutral-900 uppercase dark:text-white">Objectives</h4>
                       <ul className="space-y-2">
                         {a.objectives.map((o) => (
                           <li key={o} className="flex gap-2 text-sm text-neutral-600 dark:text-neutral-400">
@@ -65,7 +65,7 @@ export default function Program() {
                       </ul>
                     </div>
                     <div>
-                      <h4 className="mb-2.5 text-xs font-bold tracking-wider text-neutral-900 uppercase dark:text-white">Benefits</h4>
+                      <h4 className="mb-2.5 text-xs font-semibold tracking-wider text-neutral-900 uppercase dark:text-white">Benefits</h4>
                       <ul className="space-y-2">
                         {a.benefits.map((b) => (
                           <li key={b} className="flex gap-2 text-sm text-neutral-600 dark:text-neutral-400">
@@ -83,7 +83,7 @@ export default function Program() {
                     <div className="absolute -bottom-12 -left-8 h-52 w-52 rounded-full bg-white/10" />
                     <div className="relative text-center text-white">
                       <a.icon className="mx-auto mb-4 h-16 w-16 sm:h-20 sm:w-20" strokeWidth={1.5} />
-                      <p className="font-heading text-xl font-bold sm:text-2xl">{a.title}</p>
+                      <p className="font-heading text-xl font-semibold sm:text-2xl">{a.title}</p>
                     </div>
                   </div>
                 </ScrollReveal>
@@ -93,15 +93,15 @@ export default function Program() {
         </div>
       </section>
 
-      <section className="ethiopian-pattern bg-white py-20 md:py-28 dark:bg-dark-bg">
+      <section className="mesh-pattern bg-white py-20 md:py-28 dark:bg-dark-bg">
         <div className="mx-auto max-w-6xl px-4">
           <SectionHeading title="A Typical Session" subtitle="Three hours, a clear rhythm." />
           <ol className="grid gap-6 md:grid-cols-4">
             {session.map((s, i) => (
               <ScrollReveal key={s.t} delay={i * 0.12}>
-                <li className="relative h-full list-none rounded-2xl border border-neutral-100 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <span className="mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-primary font-heading font-bold text-white">{i + 1}</span>
-                  <h3 className="mb-1 font-heading text-lg font-bold text-neutral-900 dark:text-white">{s.t}</h3>
+                <li className="relative h-full list-none rounded-2xl border border-navy/5 bg-soft p-6 dark:border-neutral-800 dark:bg-dark-card">
+                  <span className="mb-3 flex h-9 w-9 items-center justify-center rounded-full bg-primary font-heading font-semibold text-white">{i + 1}</span>
+                  <h3 className="mb-1 font-heading text-lg font-semibold text-navy dark:text-white">{s.t}</h3>
                   <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{s.d}</p>
                 </li>
               </ScrollReveal>

@@ -38,7 +38,7 @@ function Shell({ children, right }: { children: React.ReactNode; right?: React.R
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-3 px-4 py-3">
           <LogoMark className="h-9" />
           <div className="mr-auto leading-tight">
-            <p className="font-heading text-sm font-extrabold tracking-wider text-primary uppercase dark:text-primary-light">HAS Coders</p>
+            <p className="font-heading text-sm font-semibold tracking-wider text-primary uppercase dark:text-primary-light">HAS Coders</p>
             <p className="text-xs text-neutral-500">Admin panel</p>
           </div>
           {right}
@@ -90,7 +90,7 @@ function Login({ signIn }: { signIn: (e: string, p: string) => Promise<void> }) 
       <div className="w-full max-w-sm">
         <div className="mb-6 flex flex-col items-center text-center">
           <LogoMark className="mb-3 h-14" />
-          <h1 className="font-heading text-2xl font-bold text-neutral-900 dark:text-white">Admin sign in</h1>
+          <h1 className="font-heading text-2xl font-semibold text-navy dark:text-white">Admin sign in</h1>
           <p className="text-sm text-neutral-500">For the HAS Coders teaching team</p>
         </div>
         <Card>
@@ -198,7 +198,7 @@ export default function AdminApp() {
           <div className="flex items-start gap-3">
             <ShieldAlert className="mt-0.5 h-6 w-6 shrink-0 text-accent" />
             <div>
-              <h2 className="font-heading text-lg font-bold text-neutral-900 dark:text-white">This account isn’t an admin</h2>
+              <h2 className="font-heading text-lg font-semibold text-navy dark:text-white">This account isn’t an admin</h2>
               <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400">
                 You’re signed in as <strong>{session?.user.email}</strong>, but that account hasn’t been given admin access. Ask the site owner to add it
                 (README → “Add an admin”).

@@ -3,14 +3,14 @@ import type { TimelineItem } from '@/components/ui/Timeline'
 export const journey: TimelineItem[] = [
   {
     phase: 'Where it started',
-    title: 'Learning at AddisCoder',
-    text: 'Our founders took part in AddisCoder, a free summer program in Addis Ababa that introduces high schoolers to programming and algorithms.',
+    title: 'A student-led idea',
+    text: 'A group of high school students in Addis Ababa fell in love with programming and algorithms — and wished every classmate could have the same chance.',
     state: 'done',
   },
   {
     phase: 'The idea',
     title: 'Pass it on',
-    text: 'Instead of keeping what they learned, they decided to teach it to their fellow high school students: a program built by students, for students, and free for everyone.',
+    text: 'Instead of keeping what they learned, they decided to teach it to their fellow high schoolers: a program built by students, for students, and free for everyone.',
     state: 'done',
   },
   {

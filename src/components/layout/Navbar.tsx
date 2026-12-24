@@ -50,10 +50,10 @@ export default function Navbar() {
               const linkCls = cn(
                 'flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold transition-all duration-200 xl:px-4 xl:text-[0.95rem]',
                 active
-                  ? 'font-bold text-secondary'
+                  ? 'font-semibold text-secondary'
                   : solid
                     ? 'text-neutral-700 hover:text-primary dark:text-neutral-200 dark:hover:text-secondary'
-                    : 'text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.6)] hover:text-secondary',
+                    : 'text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.5)] hover:text-secondary',
               )
               return (
                 <div key={item.label} className="group relative">
@@ -92,9 +92,8 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <Link
               to="/apply"
-              className="hidden items-center gap-2 rounded-full bg-secondary px-5 py-2 text-sm font-bold text-neutral-900 shadow-xl transition-all duration-300 hover:-translate-y-0.5 hover:bg-secondary-light hover:shadow-secondary/20 sm:inline-flex"
+              className="gradient-cta hidden items-center gap-2 rounded-full px-6 py-2.5 text-sm font-medium text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:brightness-105 sm:inline-flex"
             >
-              <Heart className="h-3.5 w-3.5 fill-accent text-accent" />
               Apply
             </Link>
             <button
@@ -103,7 +102,7 @@ export default function Navbar() {
               aria-expanded={open}
               className={cn(
                 'cursor-pointer rounded-lg p-2 transition-colors lg:hidden',
-                solid ? 'text-neutral-900 dark:text-white' : 'text-white',
+                solid ? 'text-navy dark:text-white' : 'text-white',
               )}
             >
               {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -157,9 +156,9 @@ export default function Navbar() {
             <div className="mx-auto mt-6 max-w-md">
               <Link
                 to="/apply"
-                className="flex items-center justify-center gap-2 rounded-full bg-secondary py-3 font-bold text-neutral-900 shadow-lg"
+                className="flex items-center justify-center gap-2 gradient-cta rounded-full py-3 font-semibold text-white shadow-lg"
               >
-                <Heart className="h-4 w-4 fill-accent text-accent" />
+                <Heart className="h-4 w-4 fill-white text-white" />
                 Apply for the next cohort
               </Link>
             </div>

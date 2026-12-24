@@ -4,6 +4,8 @@ import Button from './Button'
 interface Props {
   title: string
   subtitle?: string
+  /** small label above the headline, shown as "– Label" */
+  eyebrow?: string
   primaryLabel: string
   primaryTo?: string
   primaryHref?: string
@@ -12,9 +14,11 @@ interface Props {
   secondaryHref?: string
 }
 
+/** Clean light banner: eyebrow + headline on the left, flat orange button(s) on the right. */
 export default function CTABanner({
   title,
   subtitle,
+  eyebrow = 'Join us',
   primaryLabel,
   primaryTo,
   primaryHref,
@@ -23,47 +27,30 @@ export default function CTABanner({
   secondaryHref,
 }: Props) {
   return (
-    <section className="relative overflow-hidden py-16 sm:py-24 md:py-28">
-      <div className="gradient-hero absolute inset-0" />
-      <div className="ethiopian-pattern-light absolute inset-0 opacity-40" />
-      <div className="relative flex w-full flex-col items-center justify-center px-4 sm:px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-50px' }}
-          transition={{ duration: 0.6, ease: 'easeOut' }}
-          className="flex w-full max-w-4xl flex-col items-center text-center"
-        >
-          <h2 className="text-balance mb-5 w-full font-heading text-2xl leading-tight font-bold text-white sm:mb-6 sm:text-3xl md:text-4xl lg:text-5xl">
-            {title}
-          </h2>
-          {subtitle && (
-            <p className="text-balance mb-2 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg md:text-xl">
-              {subtitle}
-            </p>
-          )}
-          <div className="mt-8 flex w-full flex-col items-center justify-center gap-4 pt-2 sm:mt-10 sm:flex-row sm:gap-6">
-            <Button
-              variant="secondary"
-              to={primaryTo}
-              href={primaryHref}
-              className="w-[190px] justify-center py-2 text-xs font-medium shadow-md hover:shadow-lg sm:w-[210px] sm:py-2.5 sm:text-sm"
-            >
-              {primaryLabel}
+    <section className="relative border-t border-navy/5 bg-soft py-16 sm:py-20 md:py-24 dark:border-white/5 dark:bg-dark-surface">
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: '-50px' }}
+        transition={{ duration: 0.6, ease: 'easeOut' }}
+        className="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-[1.6fr_1fr] lg:gap-16"
+      >
+        <div>
+          <p className="mb-3 text-sm font-semibold text-primary">– {eyebrow}</p>
+          <h2 className="text-balance font-heading text-3xl leading-tight font-semibold text-navy sm:text-4xl dark:text-white">{title}</h2>
+          {subtitle && <p className="mt-4 max-w-2xl text-base leading-relaxed text-navy/70 dark:text-neutral-300">{subtitle}</p>}
+        </div>
+        <div className="flex flex-col items-start gap-3 sm:flex-row sm:items-center lg:justify-end">
+          <Button variant="primary" to={primaryTo} href={primaryHref} size="lg" className="px-7 py-3">
+            {primaryLabel}
+          </Button>
+          {secondaryLabel && (
+            <Button variant="outline" to={secondaryTo} href={secondaryHref} size="lg" className="px-7 py-3">
+              {secondaryLabel}
             </Button>
-            {secondaryLabel && (
-              <Button
-                variant="outlineLight"
-                to={secondaryTo}
-                href={secondaryHref}
-                className="w-[190px] justify-center py-2 text-xs font-medium sm:w-[210px] sm:py-2.5 sm:text-sm"
-              >
-                {secondaryLabel}
-              </Button>
-            )}
-          </div>
-        </motion.div>
-      </div>
+          )}
+        </div>
+      </motion.div>
     </section>
   )
 }

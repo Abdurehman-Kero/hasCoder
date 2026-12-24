@@ -12,7 +12,7 @@ export interface Album {
   photos: GalleryPhoto[]
 }
 
-/** Add a new album per cohort (the same way AddisCoder keeps a photo album per year). */
+/** Add a new album per cohort. */
 export const albums: Album[] = [
   {
     id: '2026',

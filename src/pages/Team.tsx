@@ -101,7 +101,7 @@ function StaffDirectory() {
               <div className="gradient-gold mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl text-neutral-900">
                 <UsersRound className="h-8 w-8" />
               </div>
-              <h3 className="mb-3 font-heading text-2xl font-bold text-neutral-900 dark:text-white">Team profiles coming soon</h3>
+              <h3 className="mb-3 font-heading text-2xl font-semibold text-navy dark:text-white">Team profiles coming soon</h3>
               <p className="leading-relaxed text-neutral-600 dark:text-neutral-400">
                 We’re preparing photos and short bios for our Cohort 1 instructors and organizers. Meanwhile, you can reach us through
                 Telegram <strong>@{site.telegramHandle}</strong> or by email.
@@ -131,7 +131,7 @@ function StaffDirectory() {
             <div className="space-y-14">
               {current.groups.map((g) => (
                 <div key={g.title}>
-                  <h3 className="mb-6 border-b border-neutral-200 pb-3 font-heading text-2xl font-bold text-neutral-900 dark:border-neutral-800 dark:text-white">{g.title}</h3>
+                  <h3 className="mb-6 border-b border-neutral-200 pb-3 font-heading text-2xl font-semibold text-navy dark:border-neutral-800 dark:text-white">{g.title}</h3>
                   <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-4">
                     {g.members.map((m, i) => (
                       <ScrollReveal key={m.key} delay={Math.min(i * 0.05, 0.3)}>
@@ -139,11 +139,11 @@ function StaffDirectory() {
                           {m.photo ? (
                             <img src={m.photo} alt={m.name} loading="lazy" className="mx-auto mb-3 aspect-square w-full max-w-[170px] rounded-2xl object-cover shadow-sm transition group-hover:shadow-lg" />
                           ) : (
-                            <div className="gradient-primary mx-auto mb-3 flex aspect-square w-full max-w-[170px] items-center justify-center rounded-2xl font-heading text-4xl font-bold text-white">
+                            <div className="gradient-primary mx-auto mb-3 flex aspect-square w-full max-w-[170px] items-center justify-center rounded-2xl font-heading text-4xl font-semibold text-white">
                               {initials(m.name)}
                             </div>
                           )}
-                          <p className="font-heading font-bold text-neutral-900 group-hover:text-primary dark:text-white">{m.name}</p>
+                          <p className="font-heading font-semibold text-neutral-900 group-hover:text-primary dark:text-white">{m.name}</p>
                           <p className="text-sm text-primary dark:text-primary-light">{m.role}</p>
                           {m.affiliation && <p className="text-sm text-neutral-500">{m.affiliation}</p>}
                         </a>
@@ -161,7 +161,7 @@ function StaffDirectory() {
 }
 
 export default function Team() {
-  usePageMeta('Team', 'Meet the students — AddisCoder graduates — who plan, teach and run HAS Coders.')
+  usePageMeta('Team', 'Meet the high school students who plan, teach and run HAS Coders.')
 
   return (
     <>
@@ -170,7 +170,7 @@ export default function Team() {
         description="The students who plan, teach and run HAS Coders — learners just like you, a few steps further along."
         image="/images/class-teaching.webp"
         imagePosition="center 40%"
-        badge="AddisCoder graduates · Volunteers"
+        badge="High schoolers · Volunteers"
       />
 
       <section className="bg-white py-20 md:py-28 dark:bg-dark-bg">
@@ -181,11 +181,11 @@ export default function Team() {
               const Icon = roleIcons[i]
               return (
                 <ScrollReveal key={r.title} delay={i * 0.1}>
-                  <div className="h-full rounded-2xl border border-neutral-100 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                    <div className="gradient-primary mb-4 flex h-12 w-12 items-center justify-center rounded-xl text-white">
+                  <div className="h-full rounded-2xl border border-navy/5 bg-soft p-6 dark:border-neutral-800 dark:bg-dark-card">
+                    <div className="icon-tile mb-4 flex h-12 w-12 items-center justify-center rounded-xl">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <h3 className="mb-2 font-heading text-lg font-bold text-neutral-900 dark:text-white">{r.title}</h3>
+                    <h3 className="mb-2 font-heading text-lg font-semibold text-navy dark:text-white">{r.title}</h3>
                     <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{r.text}</p>
                   </div>
                 </ScrollReveal>
@@ -207,7 +207,7 @@ export default function Team() {
                   <Handshake className="h-8 w-8" />
                 </div>
                 <div>
-                  <h3 className="font-heading text-xl font-bold text-neutral-900 dark:text-white">{p.name}</h3>
+                  <h3 className="font-heading text-xl font-semibold text-navy dark:text-white">{p.name}</h3>
                   <p className="mb-1 text-sm font-semibold text-primary dark:text-primary-light">{p.role}</p>
                   <p className="text-neutral-600 dark:text-neutral-400">{p.blurb}</p>
                 </div>
@@ -223,8 +223,9 @@ export default function Team() {
       </section>
 
       <CTABanner
+        eyebrow="Our biggest strength"
         title="Want to teach with us?"
-        subtitle="We are looking for AddisCoder alumni, strong programmers and enthusiastic helpers for the next cohort."
+        subtitle="We are looking for high schoolers, strong programmers and enthusiastic helpers for the next cohort."
         primaryLabel="Volunteer to Teach"
         primaryTo="/get-involved#volunteer"
         secondaryLabel="Contact Us"

@@ -16,8 +16,7 @@ interface Props {
 }
 
 /**
- * Wordmark follows the ETKNOCS lock-up: three-colour name (Ethiopian green · gold · red),
- * a hairline, then a two-line descriptor.
+ * Wordmark: HAS in white/navy, CODERS in ember orange, a hairline, then a two-line descriptor.
  */
 export default function Logo({ solid = false, onDark = false, className = '', to = '/' }: Props) {
   const light = onDark || !solid
@@ -27,10 +26,9 @@ export default function Logo({ solid = false, onDark = false, className = '', to
         <LogoMark className={cn('h-10 transition-all duration-300 group-hover:scale-105 sm:h-11', light && 'drop-shadow')} />
       </div>
       <div className="flex max-h-[38px] flex-col justify-center text-left leading-none select-none">
-        <div className="flex items-center font-heading text-[13px] font-extrabold tracking-[0.18em] uppercase sm:text-[15px] sm:tracking-[0.2em]">
-          <span className={light ? 'text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]' : 'text-primary dark:text-primary-light'}>HAS</span>
-          <span className={cn('text-secondary', light && 'drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]')}>COD</span>
-          <span className={cn('text-[#E53935]', light && 'drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]')}>ERS</span>
+        <div className="flex items-center font-heading text-[13px] font-semibold tracking-[0.18em] uppercase sm:text-[15px] sm:tracking-[0.2em]">
+          <span className={light ? 'text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]' : 'text-navy dark:text-white'}>HAS</span>
+          <span className={cn('text-secondary', light && 'drop-shadow-[0_1px_2px_rgba(0,0,0,0.6)]')}>CODERS</span>
         </div>
         <div className={cn('my-0.5 w-[96%] border-t', light ? 'border-white/50' : 'border-neutral-400 dark:border-neutral-600')} />
         <div
@@ -39,8 +37,8 @@ export default function Logo({ solid = false, onDark = false, className = '', to
             light ? 'text-white/95 drop-shadow-[0_1px_2px_rgba(0,0,0,0.8)]' : 'text-neutral-700 dark:text-neutral-300',
           )}
         >
-          <div>Student-led Python</div>
-          <div>&amp; Algorithms Bootcamp</div>
+          <div>By high schoolers,</div>
+          <div>for high schoolers</div>
         </div>
       </div>
     </Link>

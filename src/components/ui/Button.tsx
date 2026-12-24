@@ -20,15 +20,15 @@ interface Props {
 }
 
 const base =
-  'inline-flex items-center justify-center rounded-full font-medium whitespace-nowrap transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 sm:font-semibold'
+  'inline-flex items-center justify-center rounded-full font-medium whitespace-nowrap transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 sm:font-medium'
 
 const variants: Record<Variant, string> = {
-  primary: 'bg-primary text-white shadow-lg hover:bg-primary-light focus-visible:ring-primary',
-  secondary: 'bg-secondary text-neutral-900 shadow-lg hover:bg-secondary-light focus-visible:ring-secondary',
+  primary: 'gradient-cta text-white shadow-md hover:brightness-105 focus-visible:ring-primary',
+  secondary: 'gradient-cta text-white shadow-md hover:brightness-105 focus-visible:ring-secondary',
   outline:
     'border-2 border-primary text-primary hover:bg-primary hover:text-white focus-visible:ring-primary dark:border-primary-light dark:text-primary-light dark:hover:bg-primary-light dark:hover:text-white',
   outlineLight:
-    'border-2 border-white/80 text-white shadow-md hover:bg-white hover:text-primary focus-visible:ring-white',
+    'border-2 border-white/80 text-white shadow-md hover:bg-white hover:text-neutral-900 focus-visible:ring-white',
   ghost: 'text-primary hover:bg-primary/10 focus-visible:ring-primary dark:text-primary-light',
 }
 
@@ -53,7 +53,7 @@ export default function Button({
     base,
     variants[variant],
     sizes[size],
-    disabled ? 'pointer-events-none cursor-not-allowed opacity-50 grayscale' : 'cursor-pointer hover:-translate-y-0.5 hover:shadow-xl',
+    disabled ? 'pointer-events-none cursor-not-allowed opacity-50 grayscale' : 'cursor-pointer hover:-translate-y-0.5 hover:shadow-lg',
     className,
   )
 

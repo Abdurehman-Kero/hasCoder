@@ -219,7 +219,7 @@ export default function MaterialsPanel({ batches }: { batches: Batch[] }) {
             <ul className="divide-y divide-neutral-100 dark:divide-neutral-800">
               {items.map((m) => (
                 <li key={m.id} className="flex flex-wrap items-center gap-3 py-3">
-                  <span className="w-16 shrink-0 text-xs font-bold text-primary uppercase dark:text-primary-light">{m.day === null ? 'General' : `Day ${m.day}`}</span>
+                  <span className="w-16 shrink-0 text-xs font-semibold text-primary uppercase dark:text-primary-light">{m.day === null ? 'General' : `Day ${m.day}`}</span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-semibold text-neutral-900 dark:text-white">{m.title}</p>
                     <p className="truncate text-xs text-neutral-500">

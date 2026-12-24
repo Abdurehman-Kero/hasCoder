@@ -50,7 +50,7 @@ export const syllabi: SyllabusYear[] = [
     dates: 'From August 31, 2026 · 5 days a week · 3 hours a day',
     venue: 'Kotebe University STEM Center, Addis Ababa',
     intro:
-      'A two-week course on Python and algorithms for high school students, taught by AddisCoder graduates. Week 1 builds the programming fundamentals; Week 2 turns them into problem-solving skill. Guest speakers join throughout the course.',
+      'A two-week course on Python and algorithms for high school students, taught by high school students. Week 1 builds the programming fundamentals; Week 2 turns them into problem-solving skill. Guest speakers join throughout the course.',
     weeks: [
       {
         n: 1,

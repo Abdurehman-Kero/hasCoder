@@ -14,23 +14,23 @@ function DayCard({ d }: { d: Day }) {
   return (
     <motion.article
       whileHover={{ y: -3 }}
-      className="rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm transition-shadow hover:shadow-lg sm:p-6 dark:border-neutral-800 dark:bg-dark-card"
+      className="rounded-2xl border border-navy/5 bg-soft p-5 transition-shadow hover:shadow-lg sm:p-6 dark:border-neutral-800 dark:bg-dark-card"
     >
       <header className="mb-4 flex flex-wrap items-center gap-3">
-        <span className="gradient-primary flex h-11 min-w-11 items-center justify-center rounded-xl px-2 font-heading text-sm font-bold text-white">
+        <span className="gradient-primary flex h-11 min-w-11 items-center justify-center rounded-xl px-2 font-heading text-sm font-semibold text-white">
           Day {d.n}
         </span>
-        <h3 className="font-heading text-lg font-bold text-neutral-900 sm:text-xl dark:text-white">{d.title}</h3>
+        <h3 className="font-heading text-lg font-semibold text-navy sm:text-xl dark:text-white">{d.title}</h3>
         {d.status === 'outline' && (
           <span
             title="Planned path — to be confirmed"
-            className="rounded-full border border-neutral-200 px-2 py-0.5 text-[10px] font-bold tracking-wider text-neutral-500 uppercase dark:border-neutral-700"
+            className="rounded-full border border-neutral-200 px-2 py-0.5 text-[10px] font-semibold tracking-wider text-neutral-500 uppercase dark:border-neutral-700"
           >
             Outline
           </span>
         )}
         {d.milestone && (
-          <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-secondary/20 px-2.5 py-1 text-xs font-bold text-secondary-dark dark:text-secondary">
+          <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-secondary/20 px-2.5 py-1 text-xs font-semibold text-secondary-dark dark:text-secondary">
             <Trophy className="h-3.5 w-3.5" /> {d.milestone}
           </span>
         )}
@@ -42,7 +42,7 @@ function DayCard({ d }: { d: Day }) {
           { k: 'Part B', p: d.partB },
         ].map(({ k, p }) => (
           <div key={k} className="rounded-xl bg-neutral-50 p-4 dark:bg-dark-surface">
-            <p className="mb-1 text-[11px] font-bold tracking-wider text-primary uppercase dark:text-primary-light">{k}</p>
+            <p className="mb-1 text-[11px] font-semibold tracking-wider text-primary uppercase dark:text-primary-light">{k}</p>
             <p className="font-semibold text-neutral-900 dark:text-white">{p.title}</p>
             <p className="mt-1 text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{p.detail}</p>
           </div>
@@ -88,7 +88,7 @@ export default function Syllabus() {
 
       <section className="bg-white py-16 md:py-24 dark:bg-dark-bg">
         <div className="mx-auto max-w-5xl px-4">
-          {/* year switcher, like AddisCoder's Syllabus ▸ 2026 / 2025 … menu */}
+          {/* year switcher, Syllabus ▸ 2026 / 2025 … menu */}
           <div className="mb-10 flex flex-wrap items-center justify-center gap-3" role="tablist" aria-label="Choose a cohort">
             {syllabi.map((x) => (
               <button
@@ -104,14 +104,14 @@ export default function Syllabus() {
                 )}
               >
                 {x.year} · {x.label}
-                {x.status === 'soon' && <span className="ml-2 text-[10px] font-bold tracking-wider uppercase opacity-70">Soon</span>}
+                {x.status === 'soon' && <span className="ml-2 text-[10px] font-semibold tracking-wider uppercase opacity-70">Soon</span>}
               </button>
             ))}
           </div>
 
           <ScrollReveal key={year}>
             <div className="mb-14 rounded-3xl border border-neutral-100 bg-neutral-50 p-6 sm:p-8 dark:border-neutral-800 dark:bg-dark-card">
-              <h2 className="mb-3 font-heading text-2xl font-bold text-neutral-900 sm:text-3xl dark:text-white">
+              <h2 className="mb-3 font-heading text-2xl font-semibold text-navy sm:text-3xl dark:text-white">
                 {s.year} Course Materials <span className="text-primary dark:text-primary-light">· {s.label}</span>
               </h2>
               <p className="mb-5 leading-relaxed text-neutral-600 dark:text-neutral-400">{s.intro}</p>
@@ -139,7 +139,7 @@ export default function Syllabus() {
                 <div key={w.n}>
                   <ScrollReveal>
                     <div className="mb-6 flex flex-wrap items-end gap-x-4 gap-y-1 border-b border-neutral-200 pb-4 dark:border-neutral-800">
-                      <h3 className="font-heading text-2xl font-bold text-neutral-900 sm:text-3xl dark:text-white">Week {w.n}</h3>
+                      <h3 className="font-heading text-2xl font-semibold text-navy sm:text-3xl dark:text-white">Week {w.n}</h3>
                       <p className="font-heading text-lg font-semibold text-primary dark:text-primary-light">{w.title}</p>
                       <p className="basis-full text-neutral-600 dark:text-neutral-400">{w.summary}</p>
                     </div>

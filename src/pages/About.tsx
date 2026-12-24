@@ -5,7 +5,7 @@ import ScrollReveal from '@/components/ui/ScrollReveal'
 import Card from '@/components/ui/Card'
 import Timeline from '@/components/ui/Timeline'
 import CTABanner from '@/components/ui/CTABanner'
-import Roots from '@/components/sections/Roots'
+import StudentsFirst from '@/components/sections/StudentsFirst'
 import { journey } from '@/data/timeline'
 import { site } from '@/config/site'
 import { usePageMeta } from '@/hooks/usePageMeta'
@@ -24,7 +24,7 @@ const how = [
 ]
 
 export default function About() {
-  usePageMeta('About', 'HAS Coders is a free, student-led Python and algorithms bootcamp for Ethiopian high school students, built by AddisCoder graduates.')
+  usePageMeta('About', 'HAS Coders is a free, student-led Python and algorithms bootcamp for Ethiopian high school students, built by high schoolers, for high schoolers.')
   return (
     <>
       <PageHero
@@ -38,12 +38,12 @@ export default function About() {
       <section className="bg-white py-20 md:py-28 dark:bg-dark-bg">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-2">
           <ScrollReveal direction="right">
-            <h2 className="mb-6 font-heading text-3xl font-bold text-neutral-900 md:text-4xl dark:text-white">Our Story</h2>
+            <h2 className="mb-6 font-heading text-3xl font-semibold text-navy md:text-4xl dark:text-white">Our Story</h2>
             <div className="space-y-4 leading-relaxed text-neutral-600 dark:text-neutral-400">
               <p>
                 HAS Coders began with a simple thought: <strong className="text-neutral-900 dark:text-white">what we learned should not stop with us.</strong>{' '}
-                Our founders are graduates of AddisCoder, the free summer program that introduces Ethiopian high schoolers to programming and
-                algorithms. They came out of it with new skills — and the wish that more students could have the same experience.
+                Our founders are high school students who discovered programming and algorithms — and wished that every classmate could have the
+                same experience.
               </p>
               <p>
                 So they built HAS Coders: a free, hands-on Python and algorithms bootcamp, designed and taught by students for other high
@@ -71,7 +71,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="ethiopian-pattern bg-neutral-50 py-20 md:py-24 dark:bg-dark-surface">
+      <section className="mesh-pattern bg-neutral-50 py-20 md:py-24 dark:bg-dark-surface">
         <div className="mx-auto grid max-w-5xl gap-8 px-4 md:grid-cols-2">
           <ScrollReveal>
             <Card
@@ -96,12 +96,12 @@ export default function About() {
           <div className="grid gap-8 pt-2 md:grid-cols-3">
             {how.map((h, i) => (
               <ScrollReveal key={h.title} delay={i * 0.15}>
-                <div className="relative h-full rounded-2xl border border-neutral-100 bg-white p-8 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <span className="absolute -top-4 left-8 flex h-9 w-9 items-center justify-center rounded-full bg-secondary font-heading font-bold text-neutral-900 shadow">
+                <div className="relative h-full rounded-2xl border border-navy/5 bg-soft p-8 dark:border-neutral-800 dark:bg-dark-card">
+                  <span className="absolute -top-4 left-8 flex h-9 w-9 items-center justify-center rounded-full bg-secondary font-heading font-semibold text-neutral-900 shadow">
                     {i + 1}
                   </span>
-                  <div className="gradient-primary mb-5 flex h-14 w-14 items-center justify-center rounded-xl text-white">{h.icon}</div>
-                  <h3 className="mb-2 font-heading text-xl font-bold text-neutral-900 dark:text-white">{h.title}</h3>
+                  <div className="icon-tile mb-5 flex h-14 w-14 items-center justify-center rounded-xl">{h.icon}</div>
+                  <h3 className="mb-2 font-heading text-xl font-semibold text-navy dark:text-white">{h.title}</h3>
                   <p className="leading-relaxed text-neutral-600 dark:text-neutral-400">{h.text}</p>
                 </div>
               </ScrollReveal>
@@ -138,7 +138,7 @@ export default function About() {
                 <Handshake className="h-8 w-8" />
               </div>
               <div>
-                <h3 className="mb-1 font-heading text-xl font-bold text-neutral-900 dark:text-white">In partnership with {site.partners[0].name}</h3>
+                <h3 className="mb-1 font-heading text-xl font-semibold text-navy dark:text-white">In partnership with {site.partners[0].name}</h3>
                 <p className="text-neutral-600 dark:text-neutral-400">{site.partners[0].blurb}</p>
               </div>
             </div>
@@ -146,7 +146,7 @@ export default function About() {
         </div>
       </section>
 
-      <Roots />
+      <StudentsFirst />
       <CTABanner
         title="Be part of the next cohort"
         subtitle="Whether you want to learn, teach or support — there’s a place for you at HAS Coders."

@@ -21,14 +21,14 @@ export default function Footer() {
   ].filter((s) => s.href)
 
   return (
-    <footer className="relative bg-neutral-900 text-neutral-400 dark:bg-[#0a120d]">
+    <footer className="bg-footer text-neutral-300 dark:bg-dark-surface">
       <div className="mx-auto max-w-6xl px-4 py-14 md:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
           <div>
             <Logo onDark to="/" />
             <p className="mt-5 max-w-xs text-sm leading-relaxed">
-              A free Python &amp; algorithms bootcamp for Ethiopian high school students — designed and taught by AddisCoder
-              graduates. Students teaching students.
+              A free Python &amp; algorithms bootcamp for Ethiopian high school students — started by high schoolers, for high
+              schoolers. Students teaching students.
             </p>
             <div className="mt-5 flex items-center gap-3">
               {socials.map(({ href, label, Icon }) => (
@@ -38,7 +38,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-neutral-300 transition hover:bg-secondary hover:text-neutral-900"
+                  className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-neutral-300 transition hover:bg-secondary hover:text-white"
                 >
                   <Icon />
                 </a>

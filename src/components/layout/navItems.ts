@@ -9,7 +9,7 @@ export interface NavItem {
   children?: NavChild[]
 }
 
-/** 7 top-level items + a gold CTA, mirroring the ETKNOCS header. */
+/** Top-level items + an Apply CTA. */
 export const navItems: NavItem[] = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },

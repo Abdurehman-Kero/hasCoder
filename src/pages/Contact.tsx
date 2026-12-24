@@ -37,7 +37,7 @@ export default function Contact() {
       <section className="bg-white py-20 md:py-28 dark:bg-dark-bg">
         <div className="mx-auto grid max-w-6xl gap-12 px-4 lg:grid-cols-[1.4fr_1fr]">
           <ScrollReveal direction="right">
-            <h2 className="mb-6 font-heading text-3xl font-bold text-neutral-900 dark:text-white">Send a Message</h2>
+            <h2 className="mb-6 font-heading text-3xl font-semibold text-navy dark:text-white">Send a Message</h2>
             <form onSubmit={onSubmit} className="relative space-y-5">
               <Honeypot />
               <div className="grid gap-5 sm:grid-cols-2">
@@ -54,43 +54,43 @@ export default function Contact() {
           </ScrollReveal>
 
           <ScrollReveal direction="left">
-            <h2 className="mb-6 font-heading text-3xl font-bold text-neutral-900 dark:text-white">Get in Touch</h2>
+            <h2 className="mb-6 font-heading text-3xl font-semibold text-navy dark:text-white">Get in Touch</h2>
             <ul className="space-y-5">
               <li className="flex gap-4">
-                <span className="gradient-primary flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white">
+                <span className="icon-tile flex h-11 w-11 shrink-0 items-center justify-center rounded-xl">
                   <Mail className="h-5 w-5" />
                 </span>
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-neutral-500 uppercase">Email</p>
+                  <p className="text-xs font-semibold tracking-wider text-neutral-500 uppercase">Email</p>
                   <a href={`mailto:${site.email}`} className="font-semibold break-all text-neutral-900 hover:text-primary dark:text-white">
                     {site.email}
                   </a>
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="gradient-primary flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white">
+                <span className="icon-tile flex h-11 w-11 shrink-0 items-center justify-center rounded-xl">
                   <TelegramIcon />
                 </span>
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-neutral-500 uppercase">Telegram</p>
+                  <p className="text-xs font-semibold tracking-wider text-neutral-500 uppercase">Telegram</p>
                   <a href={site.telegramUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-neutral-900 hover:text-primary dark:text-white">
                     @{site.telegramHandle}
                   </a>
                 </div>
               </li>
               <li className="flex gap-4">
-                <span className="gradient-primary flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white">
+                <span className="icon-tile flex h-11 w-11 shrink-0 items-center justify-center rounded-xl">
                   <MapPin className="h-5 w-5" />
                 </span>
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-neutral-500 uppercase">Location</p>
+                  <p className="text-xs font-semibold tracking-wider text-neutral-500 uppercase">Location</p>
                   <p className="font-semibold text-neutral-900 dark:text-white">{site.venue.name}</p>
                   <p className="text-sm text-neutral-600 dark:text-neutral-400">{site.venue.city}</p>
                 </div>
               </li>
             </ul>
 
-            <h3 className="mt-10 mb-4 font-heading text-xl font-bold text-neutral-900 dark:text-white">Follow Us</h3>
+            <h3 className="mt-10 mb-4 font-heading text-xl font-semibold text-navy dark:text-white">Follow Us</h3>
             {socials.length > 0 ? (
               <div className="flex gap-3">
                 {socials.map(({ href, label, Icon }) => (

@@ -62,7 +62,7 @@ export const learningAreas: LearningArea[] = [
       'Pair up and learn from classmates',
     ],
     benefits: ['Real hands-on coding experience', 'Learning alongside other young tech enthusiasts', 'Projects you can be proud to show'],
-    tone: 'from-[#b71c1c] to-[#e53935]',
+    tone: 'from-[#c4520a] to-[#f7931e]',
   },
   {
     id: 'levels',
@@ -78,7 +78,7 @@ export const learningAreas: LearningArea[] = [
       'Review and consolidate before moving on',
     ],
     benefits: ['A pace that fits first-timers', 'Room to grow for fast learners', 'A strong programming and problem-solving foundation'],
-    tone: 'from-[#00695c] to-[#26a69a]',
+    tone: 'from-[#1b2438] to-[#2f3d5c]',
   },
   {
     id: 'speakers',
@@ -89,6 +89,6 @@ export const learningAreas: LearningArea[] = [
       'Beyond the code, we invite guest speakers to share their journeys, so students can see what is possible and ask the questions they cannot ask anywhere else.',
     objectives: ['Hear real stories from tech and university life', 'Ask career and study-path questions', 'Discover fields you might not know exist'],
     benefits: ['Inspiration and direction', 'Connections to the wider tech community', 'A clearer picture of your own next steps'],
-    tone: 'from-[#4a148c] to-[#7b1fa2]',
+    tone: 'from-[#2f3d5c] to-[#e8650a]',
   },
 ]

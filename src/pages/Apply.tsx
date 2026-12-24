@@ -45,12 +45,12 @@ export default function Apply() {
         <div className="mx-auto max-w-4xl px-4">
           <ScrollReveal>
             <div className="gradient-hero relative overflow-hidden rounded-3xl p-8 text-center text-white sm:p-10">
-              <div className="ethiopian-pattern-light absolute inset-0 opacity-40" />
+              <div className="mesh-pattern-light absolute inset-0 opacity-40" />
               <div className="relative">
-                <span className="mb-3 inline-block rounded-full bg-secondary/20 px-3 py-1 text-xs font-bold tracking-wider text-secondary uppercase">
+                <span className="mb-3 inline-block rounded-full bg-secondary/20 px-3 py-1 text-xs font-semibold tracking-wider text-secondary uppercase">
                   {open ? 'Applications open' : 'Applications opening soon'}
                 </span>
-                <h2 className="mb-3 font-heading text-3xl font-bold sm:text-4xl">{site.nextCohort.label}</h2>
+                <h2 className="mb-3 font-heading text-3xl font-semibold sm:text-4xl">{site.nextCohort.label}</h2>
                 <p className="mx-auto mb-6 max-w-xl text-white/85">
                   {open
                     ? 'Applications are open. Apply with the button below — it only takes a few minutes.'
@@ -86,10 +86,10 @@ export default function Apply() {
             {who.map((w, i) => (
               <ScrollReveal key={w.title} delay={i * 0.12}>
                 <div className="h-full rounded-2xl border border-neutral-100 bg-white p-7 text-center shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <div className="gradient-primary mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl text-white">
+                  <div className="icon-tile mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-xl">
                     <w.icon className="h-6 w-6" />
                   </div>
-                  <h3 className="mb-2 font-heading text-lg font-bold text-neutral-900 dark:text-white">{w.title}</h3>
+                  <h3 className="mb-2 font-heading text-lg font-semibold text-navy dark:text-white">{w.title}</h3>
                   <p className="text-neutral-600 dark:text-neutral-400">{w.text}</p>
                 </div>
               </ScrollReveal>
@@ -104,12 +104,12 @@ export default function Apply() {
           <ol className="grid gap-6 pt-2 md:grid-cols-4">
             {steps.map((s, i) => (
               <ScrollReveal key={s.t} delay={i * 0.1}>
-                <li className="relative h-full list-none rounded-2xl border border-neutral-100 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <span className="absolute -top-3 -left-3 flex h-8 w-8 items-center justify-center rounded-full bg-secondary font-heading text-sm font-bold text-neutral-900 shadow">
+                <li className="relative h-full list-none rounded-2xl border border-navy/5 bg-soft p-6 dark:border-neutral-800 dark:bg-dark-card">
+                  <span className="absolute -top-3 -left-3 flex h-8 w-8 items-center justify-center rounded-full bg-secondary font-heading text-sm font-semibold text-neutral-900 shadow">
                     {i + 1}
                   </span>
                   <s.icon className="mb-3 h-7 w-7 text-primary dark:text-primary-light" />
-                  <h3 className="mb-1 font-heading text-lg font-bold text-neutral-900 dark:text-white">{s.t}</h3>
+                  <h3 className="mb-1 font-heading text-lg font-semibold text-navy dark:text-white">{s.t}</h3>
                   <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{s.d}</p>
                 </li>
               </ScrollReveal>
@@ -118,7 +118,7 @@ export default function Apply() {
         </div>
       </section>
 
-      <section id="interest" className="ethiopian-pattern scroll-mt-24 bg-white py-20 md:py-28 dark:bg-dark-bg">
+      <section id="interest" className="mesh-pattern scroll-mt-24 bg-white py-20 md:py-28 dark:bg-dark-bg">
         <div className="mx-auto max-w-3xl px-4">
           <SectionHeading
             title={open ? 'Prefer to be notified first?' : 'Register Your Interest'}

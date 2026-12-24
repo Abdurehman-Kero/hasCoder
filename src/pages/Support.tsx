@@ -73,14 +73,14 @@ export default function Support() {
         </div>
       </section>
 
-      <section className="ethiopian-pattern bg-neutral-50 py-20 md:py-28 dark:bg-dark-surface">
+      <section className="mesh-pattern bg-neutral-50 py-20 md:py-28 dark:bg-dark-surface">
         <div className="mx-auto max-w-4xl px-4">
           <SectionHeading title="How to Contribute" subtitle="We keep things personal and transparent. Reach out and we’ll talk it through." />
           <ScrollReveal>
             <div className="grid gap-6 rounded-3xl border border-neutral-100 bg-white p-6 shadow-lg sm:grid-cols-2 sm:p-10 dark:border-neutral-800 dark:bg-dark-card">
               <div className="rounded-2xl bg-neutral-50 p-6 text-center dark:bg-dark-surface">
                 <Mail className="mx-auto mb-3 h-8 w-8 text-primary dark:text-primary-light" />
-                <h3 className="mb-1 font-heading text-lg font-bold text-neutral-900 dark:text-white">Email us</h3>
+                <h3 className="mb-1 font-heading text-lg font-semibold text-navy dark:text-white">Email us</h3>
                 <p className="mb-4 text-sm break-all text-neutral-600 dark:text-neutral-400">{site.email}</p>
                 <Button variant="primary" size="sm" href={`mailto:${site.email}?subject=${encodeURIComponent('Supporting HAS Coders')}`}>
                   Write an email
@@ -88,7 +88,7 @@ export default function Support() {
               </div>
               <div className="rounded-2xl bg-neutral-50 p-6 text-center dark:bg-dark-surface">
                 <TelegramIcon className="mx-auto mb-3 h-8 w-8 text-primary dark:text-primary-light" width={32} height={32} />
-                <h3 className="mb-1 font-heading text-lg font-bold text-neutral-900 dark:text-white">Message on Telegram</h3>
+                <h3 className="mb-1 font-heading text-lg font-semibold text-navy dark:text-white">Message on Telegram</h3>
                 <p className="mb-4 text-sm text-neutral-600 dark:text-neutral-400">@{site.telegramHandle}</p>
                 <Button variant="primary" size="sm" href={site.telegramUrl}>
                   Open Telegram
@@ -109,7 +109,7 @@ export default function Support() {
                   <Building2 className="h-8 w-8" />
                 </div>
                 <div>
-                  <h3 className="font-heading text-xl font-bold text-neutral-900 dark:text-white">{p.name}</h3>
+                  <h3 className="font-heading text-xl font-semibold text-navy dark:text-white">{p.name}</h3>
                   <p className="mb-1 text-sm font-semibold text-primary dark:text-primary-light">{p.role}</p>
                   <p className="text-neutral-600 dark:text-neutral-400">{p.blurb}</p>
                 </div>

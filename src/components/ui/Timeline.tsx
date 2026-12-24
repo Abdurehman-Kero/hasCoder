@@ -8,7 +8,7 @@ export interface TimelineItem {
   state?: 'done' | 'current' | 'upcoming'
 }
 
-/** Vertical journey timeline (alternating on desktop), styled like the ETKNOCS "Our Journey & Goals". */
+/** Vertical journey timeline (alternating on desktop). */
 export default function Timeline({ items }: { items: TimelineItem[] }) {
   return (
     <div className="relative mx-auto max-w-4xl">
@@ -31,13 +31,13 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
                 viewport={{ once: true, margin: '-60px' }}
                 transition={{ duration: 0.55, ease: 'easeOut' }}
                 className={cn(
-                  'rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm transition-shadow hover:shadow-lg md:p-6 dark:border-neutral-800 dark:bg-dark-card',
+                  'rounded-2xl border border-navy/5 bg-soft p-5 transition-shadow hover:shadow-lg md:p-6 dark:border-neutral-800 dark:bg-dark-card',
                   left ? 'md:col-start-1 md:text-right' : 'md:col-start-2',
                 )}
               >
                 <span
                   className={cn(
-                    'mb-2 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold tracking-wide',
+                    'mb-2 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold tracking-wide',
                     it.state === 'upcoming'
                       ? 'bg-neutral-100 text-neutral-600 dark:bg-neutral-800 dark:text-neutral-300'
                       : 'bg-secondary/20 text-secondary-dark dark:text-secondary',
@@ -45,7 +45,7 @@ export default function Timeline({ items }: { items: TimelineItem[] }) {
                 >
                   {it.phase}
                 </span>
-                <h3 className="mb-1.5 font-heading text-lg font-bold text-neutral-900 dark:text-white">{it.title}</h3>
+                <h3 className="mb-1.5 font-heading text-lg font-semibold text-navy dark:text-white">{it.title}</h3>
                 <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{it.text}</p>
               </motion.div>
             </li>

@@ -19,7 +19,7 @@ function renderBlock(b: Block, i: number) {
       )
     case 'h':
       return (
-        <h2 key={i} className="pt-4 font-heading text-2xl font-bold text-neutral-900 dark:text-white">
+        <h2 key={i} className="pt-4 font-heading text-2xl font-semibold text-navy dark:text-white">
           {b.text}
         </h2>
       )
@@ -39,7 +39,7 @@ function renderBlock(b: Block, i: number) {
         <dl key={i} className="grid gap-4 rounded-2xl bg-neutral-50 p-5 sm:grid-cols-2 dark:bg-dark-card">
           {b.items.map((f) => (
             <div key={f.label}>
-              <dt className="text-xs font-bold tracking-wider text-neutral-500 uppercase">{f.label}</dt>
+              <dt className="text-xs font-semibold tracking-wider text-neutral-500 uppercase">{f.label}</dt>
               <dd className="font-semibold text-neutral-900 dark:text-white">{f.value}</dd>
             </div>
           ))}
@@ -129,19 +129,19 @@ export default function UpdateDetail() {
       {more.length > 0 && (
         <section className="bg-neutral-50 py-16 dark:bg-dark-surface">
           <div className="mx-auto max-w-3xl px-4">
-            <h2 className="mb-6 font-heading text-2xl font-bold text-neutral-900 dark:text-white">More updates</h2>
+            <h2 className="mb-6 font-heading text-2xl font-semibold text-navy dark:text-white">More updates</h2>
             <div className="space-y-4">
               {more.map((p) => (
                 <Link
                   key={p.slug}
                   to={`/updates/${p.slug}`}
-                  className="group flex items-center justify-between gap-4 rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm transition hover:shadow-lg dark:border-neutral-800 dark:bg-dark-card"
+                  className="group flex items-center justify-between gap-4 rounded-2xl border border-navy/5 bg-soft p-5 transition hover:shadow-lg dark:border-neutral-800 dark:bg-dark-card"
                 >
                   <div>
                     <p className="text-xs text-neutral-500">
                       {p.tag} · {p.dateLabel}
                     </p>
-                    <p className="font-heading font-bold text-neutral-900 dark:text-white">{p.title}</p>
+                    <p className="font-heading font-semibold text-neutral-900 dark:text-white">{p.title}</p>
                   </div>
                   <ArrowRight className="h-5 w-5 shrink-0 text-primary transition-transform group-hover:translate-x-1" />
                 </Link>

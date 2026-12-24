@@ -15,7 +15,7 @@ export const faqs: QA[] = [
   },
   {
     q: 'Who teaches the classes?',
-    a: 'Students. Our instructors are graduates of AddisCoder who now teach what they learned to other high schoolers — people who were in your seat not long ago.',
+    a: 'Students. Our instructors are high school students who teach other high schoolers — people who were in your seat not long ago.',
   },
   {
     q: 'How long is the program and where is it held?',

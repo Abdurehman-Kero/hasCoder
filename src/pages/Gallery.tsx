@@ -67,7 +67,7 @@ export default function Gallery() {
                     </span>
                   </button>
                   <figcaption className="p-4">
-                    <span className="mb-1.5 inline-block rounded-full bg-secondary px-2.5 py-0.5 text-[10px] font-bold text-neutral-950">{p.tag}</span>
+                    <span className="mb-1.5 inline-block rounded-full bg-secondary px-2.5 py-0.5 text-[10px] font-semibold text-neutral-950">{p.tag}</span>
                     <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{p.caption}</p>
                   </figcaption>
                 </motion.figure>

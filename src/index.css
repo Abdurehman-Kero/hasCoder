@@ -1,27 +1,36 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/inter';
-@import '@fontsource-variable/outfit';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+@import '@fontsource/poppins/800.css';
 
-/* class-based dark mode, same strategy as the ETKNOCS reference */
+/* class-based dark mode */
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  /* ── Brand palette (ETKNOCS design tokens: Ethiopian green · gold · red) ── */
-  --color-primary: #0b6e4f;
-  --color-primary-dark: #085a3f;
-  --color-primary-light: #0e8a63;
-  --color-secondary: #f4b400;
-  --color-secondary-dark: #c79100;
-  --color-secondary-light: #ffca28;
-  --color-accent: #c62828;
+  /* ── Brand palette: ink black · ember orange · deep navy · warm cream ── */
+  --color-primary: #f06423;
+  --color-primary-dark: #ee4700;
+  --color-primary-light: #f89c30;
+  --color-secondary: #ff7900;
+  --color-secondary-dark: #d66400;
+  --color-secondary-light: #ffa040;
+  --color-accent: #e5484d;
+
+  --color-navy: #304060;
+  --color-navy-dark: #202a40;
+  --color-cream: #fcf4e8;
+  --color-footer: #243050;
+  --color-soft: #f8f9fd;
 
   /* HAS Coders logo colours (used only where the mark itself appears) */
   --color-logo-green: #34fc0a;
   --color-logo-red: #e40304;
 
-  --color-dark-bg: #0f1a14;
-  --color-dark-surface: #162019;
-  --color-dark-card: #1c2b22;
+  --color-dark-bg: #182034;
+  --color-dark-surface: #1e2840;
+  --color-dark-card: #26314d;
 
   --color-neutral-50: #fafafa;
   --color-neutral-100: #f5f5f5;
@@ -35,8 +44,8 @@
   --color-neutral-900: #212121;
   --color-neutral-950: #0e0e0e;
 
-  --font-body: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-heading: 'Outfit Variable', 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Poppins', ui-sans-serif, system-ui, sans-serif;
   --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Menlo, Consolas, 'Liberation Mono', monospace;
 }
 
@@ -74,8 +83,8 @@
   h5,
   h6 {
     font-family: var(--font-heading);
-    font-weight: 700;
-    line-height: 1.2;
+    font-weight: 600;
+    line-height: 1.25;
   }
   ::selection {
     background: var(--color-secondary);
@@ -105,12 +114,12 @@
   .glass {
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    background: rgba(255, 255, 255, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.94);
+    border-bottom: 1px solid rgba(48, 64, 96, 0.08);
   }
   :root.dark .glass {
-    background: rgba(15, 26, 20, 0.85);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(24, 32, 52, 0.94);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .gradient-primary {
@@ -119,37 +128,36 @@
   .gradient-gold {
     background: linear-gradient(135deg, var(--color-secondary-dark) 0%, var(--color-secondary) 100%);
   }
+  /* ember-textured navy banner, as in the reference: dark rock with glowing orange veins */
   .gradient-hero {
-    background: linear-gradient(135deg, var(--color-dark-bg) 0%, var(--color-primary-dark) 100%);
+    background-color: #1c2640;
+    background-image:
+      radial-gradient(ellipse 55% 70% at 92% 85%, rgba(255, 121, 0, 0.7), transparent 70%),
+      radial-gradient(ellipse 40% 50% at 70% 105%, rgba(238, 71, 0, 0.55), transparent 70%),
+      radial-gradient(ellipse 30% 40% at 10% 0%, rgba(255, 121, 0, 0.12), transparent 70%),
+      linear-gradient(135deg, #1b2438 0%, #2a3350 60%, #3a2f3f 100%);
   }
 
-  /* the faint geometric pattern behind light sections (taken from ETKNOCS) */
-  .ethiopian-pattern {
+  /* faint woven-mesh texture, echoing the dark hero fabric */
+  .mesh-pattern {
     background-image:
-      linear-gradient(30deg, #0b6e4f08 12%, transparent 12.5%, transparent 87%, #0b6e4f08 87.5%),
-      linear-gradient(150deg, #0b6e4f08 12%, transparent 12.5%, transparent 87%, #0b6e4f08 87.5%),
-      linear-gradient(30deg, #0b6e4f08 12%, transparent 12.5%, transparent 87%, #0b6e4f08 87.5%),
-      linear-gradient(150deg, #0b6e4f08 12%, transparent 12.5%, transparent 87%, #0b6e4f08 87.5%);
-    background-position:
-      0 0,
-      0 0,
-      40px 70px,
-      40px 70px;
-    background-size: 80px 140px;
+      repeating-linear-gradient(45deg, #e8650a08 0 1px, transparent 1px 14px),
+      repeating-linear-gradient(-45deg, #e8650a08 0 1px, transparent 1px 14px);
   }
-  /* on dark green surfaces the pattern is drawn in white so it stays visible */
-  .ethiopian-pattern-light {
+  /* on dark surfaces the mesh is drawn in orange-white so it stays visible */
+  .mesh-pattern-light {
     background-image:
-      linear-gradient(30deg, #ffffff10 12%, transparent 12.5%, transparent 87%, #ffffff10 87.5%),
-      linear-gradient(150deg, #ffffff10 12%, transparent 12.5%, transparent 87%, #ffffff10 87.5%),
-      linear-gradient(30deg, #ffffff10 12%, transparent 12.5%, transparent 87%, #ffffff10 87.5%),
-      linear-gradient(150deg, #ffffff10 12%, transparent 12.5%, transparent 87%, #ffffff10 87.5%);
-    background-position:
-      0 0,
-      0 0,
-      40px 70px,
-      40px 70px;
-    background-size: 80px 140px;
+      repeating-linear-gradient(45deg, #ff8a1f14 0 1px, transparent 1px 14px),
+      repeating-linear-gradient(-45deg, #ff8a1f14 0 1px, transparent 1px 14px);
+  }
+  /* solid orange circle icon, as in the reference cards */
+  .icon-tile {
+    background: #ff7900;
+    color: #fff;
+    border-radius: 9999px !important;
+  }
+  .gradient-cta {
+    background: linear-gradient(90deg, #f26a1b 0%, #f4731f 100%);
   }
 
   .page-hero-padding {

@@ -56,13 +56,13 @@ function MethodCard({ m }: { m: DonationMethod }) {
   const Icon = kindIcon[m.kind] ?? Wallet
   const link = safeUrl(m.link_url)
   return (
-    <div className="flex h-full flex-col rounded-2xl border border-neutral-100 bg-white p-6 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
+    <div className="flex h-full flex-col rounded-2xl border border-navy/5 bg-soft p-6 dark:border-neutral-800 dark:bg-dark-card">
       <div className="mb-4 flex items-center gap-3">
-        <span className="gradient-primary flex h-12 w-12 items-center justify-center rounded-xl text-white">
+        <span className="icon-tile flex h-12 w-12 items-center justify-center rounded-xl">
           <Icon className="h-6 w-6" />
         </span>
         <div className="min-w-0">
-          <h3 className="font-heading text-lg font-bold text-neutral-900 dark:text-white">{m.label}</h3>
+          <h3 className="font-heading text-lg font-semibold text-navy dark:text-white">{m.label}</h3>
           <p className="text-xs font-semibold tracking-wide text-primary uppercase dark:text-primary-light">{donationKindLabels[m.kind]}</p>
         </div>
       </div>
@@ -118,7 +118,7 @@ export default function Donate() {
                   <div className="gradient-gold mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl text-neutral-900">
                     <c.icon className="h-6 w-6" />
                   </div>
-                  <h3 className="mb-2 font-heading text-lg font-bold text-neutral-900 dark:text-white">{c.title}</h3>
+                  <h3 className="mb-2 font-heading text-lg font-semibold text-navy dark:text-white">{c.title}</h3>
                   <p className="text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">{c.text}</p>
                 </div>
               </ScrollReveal>
@@ -127,7 +127,7 @@ export default function Donate() {
         </div>
       </section>
 
-      <section id="give" className="ethiopian-pattern bg-neutral-50 py-16 md:py-24 dark:bg-dark-surface">
+      <section id="give" className="mesh-pattern bg-neutral-50 py-16 md:py-24 dark:bg-dark-surface">
         <div className="mx-auto max-w-5xl px-4">
           <SectionHeading title="Ways to Give" subtitle="Choose what is easiest for you. Please tell us when you give, so we can say thank you." />
           {ways.length > 0 ? (
@@ -141,10 +141,10 @@ export default function Donate() {
           ) : (
             <ScrollReveal>
               <div className="mx-auto max-w-2xl rounded-3xl border border-neutral-100 bg-white p-8 text-center shadow-lg sm:p-10 dark:border-neutral-800 dark:bg-dark-card">
-                <div className="gradient-primary mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl text-white">
+                <div className="icon-tile mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-2xl">
                   <Heart className="h-8 w-8" />
                 </div>
-                <h3 className="mb-3 font-heading text-2xl font-bold text-neutral-900 dark:text-white">Contact us to give</h3>
+                <h3 className="mb-3 font-heading text-2xl font-semibold text-navy dark:text-white">Contact us to give</h3>
                 <p className="mb-6 leading-relaxed text-neutral-600 dark:text-neutral-400">
                   Our online payment details are being finalised. Message us and we will share exactly how to send your gift — and how it will be used.
                 </p>
@@ -165,7 +165,7 @@ export default function Donate() {
       <section className="bg-white py-16 md:py-24 dark:bg-dark-bg">
         <div className="mx-auto grid max-w-5xl gap-10 px-4 lg:grid-cols-5">
           <div className="lg:col-span-2">
-            <h2 className="mb-3 font-heading text-2xl font-bold text-neutral-900 sm:text-3xl dark:text-white">Tell us you’re giving</h2>
+            <h2 className="mb-3 font-heading text-2xl font-semibold text-navy sm:text-3xl dark:text-white">Tell us you’re giving</h2>
             <p className="mb-4 leading-relaxed text-neutral-600 dark:text-neutral-400">
               Sent a gift, or want to give something other than money — laptops, printing, a lab, a talk? Fill in the form and we’ll get back to you personally.
             </p>
@@ -230,7 +230,7 @@ export default function Donate() {
           <SectionHeading title="Thank You to Our Supporters" subtitle="HAS Coders exists because of people and organizations who believed in a group of students with an idea." />
           <ul className="grid gap-4 sm:grid-cols-2">
             {site.partners.map((p) => (
-              <li key={p.name} className="flex items-start gap-4 rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
+              <li key={p.name} className="flex items-start gap-4 rounded-2xl border border-navy/5 bg-soft p-5 dark:border-neutral-800 dark:bg-dark-card">
                 <span className="gradient-gold flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-neutral-900">
                   <Handshake className="h-5 w-5" />
                 </span>
@@ -249,8 +249,8 @@ export default function Donate() {
                 </>
               )
               return (
-                <li key={s.id} className="flex items-start gap-4 rounded-2xl border border-neutral-100 bg-white p-5 shadow-sm dark:border-neutral-800 dark:bg-dark-card">
-                  <span className="gradient-primary flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white">
+                <li key={s.id} className="flex items-start gap-4 rounded-2xl border border-navy/5 bg-soft p-5 dark:border-neutral-800 dark:bg-dark-card">
+                  <span className="icon-tile flex h-11 w-11 shrink-0 items-center justify-center rounded-xl">
                     {s.kind === 'organization' ? <Building2 className="h-5 w-5" /> : <Heart className="h-5 w-5" />}
                   </span>
                   {link ? (
