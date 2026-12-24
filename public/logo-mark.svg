@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="228 140 238 352" role="img" aria-label="HAS Coders logo">
+  <defs>
+    <clipPath id="hc-inner"><rect x="249" y="140" width="197" height="352"/></clipPath>
+  </defs>
+  <!-- red zig-zag (clipped so it tucks under the brackets exactly like the original mark) -->
+  <g clip-path="url(#hc-inner)">
+    <polyline points="424,152.5 237.4,271.5 455.5,362 272,477.5" fill="none" stroke="#e40304" stroke-width="13" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  </g>
+  <!-- green brackets -->
+  <path fill="#34fc0a" d="M236 147h36v13h-21v311h21v13h-36zM459 147h-36v13h21v311h-21v13h36z"/>
+</svg>

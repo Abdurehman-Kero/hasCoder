@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+.DS_Store
+.env.*.local
+supabase/.temp
+supabase/.branches
+# generated from supabase/schema.sql by scripts/local-db.mjs
+supabase/migrations
